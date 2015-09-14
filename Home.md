@@ -2,7 +2,6 @@
 <body>
 <p style="margin-bottom: 0in; font-family: utopia;" align="center"><b>The
 Project 2038 Frequently Asked Questions (FAQ)</b><br>
-<span style="font-style: italic;">updated August 15, 2007</span><br>
 </p>
 <p style="margin-bottom: 0in; font-family: utopia;" align="center"><i><font
  color="#000000">Warning: Dates in calendar are closer than they
@@ -20,35 +19,6 @@ your encouragement, this Web page would be a cobweb site on
  target="_blank" onclick="return top.js.OpenExtLink(window,event,this)">archive.org</a>
 by now. </font></i>
 </font></p>
-<i>Who says I don't have fans? :-)</i>
-<pre>
-Mister Porquet,
-
-I was appalled when I came across your 2038.org website.
-This liberal propaganda makes me ashamed that internet or even computers exist.
-
-Simply put, the Y2k38 bug isn't coming.
-
-Obviously you have ulterior motives. It disgusts me that our children's minds
-are filled with such outrageous ideas. The Y2k disaster never came and it's
-time that we stop living in fear of these lies that fill the internet.
-
-William, please take down your site. This is madness.
-
-Sincerely,
-Pat Metzner
---
-Oh, hello Pat,
-
-Wow, to think this little gem of an email almost got lost in my spam folder...
-
-Unless you'd actually like to discuss or debate something to do with the year
-2038 bug, I suggest you go rant elsewhere. There's lots of perfectly good
-liberal propaganda with ulterior motives elsewhere on the Net you can chew on.
-
-Sincerely,
-W.
-</pre>
 <p style="font-family: utopia;"><font color="#000000"><br>
 <a href="#What_is_the_year_2038_bug">What
 is the year 2038 bug</a><a href="#What_is_the_year_2038_bug">?</a><br>
